@@ -1,5 +1,4 @@
-Photos-Rushi: 7.98.0.1007591100  
-Telegram-Rushi: 12.10.1  
+LINE-Andrew: 26.20.0  
 
 Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases) for non-root Google APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach patched apps from Play Store  
@@ -10,7 +9,7 @@ Every APK/module is published with [GitHub build provenance attestations](https:
 ```  
 gh attestation verify <file> --repo andrewliang25/patched-apps  
 ```  
-Patches: rushiranpise/morphe-patches/patches-1.24.0.mpp  
-[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.24.0)
+Patches: andrewliang25/morphe-patches/patches-5.0.0.mpp  
+[Changelog](https://github.com/andrewliang25/morphe-patches/releases/tag/v5.0.0)
 
 CLI: MorpheApp/morphe-cli/morphe-desktop-2.7.0-all.jar    
