@@ -1,7 +1,5 @@
-Instagram-Piko: 458.0.0.58.163  
-Music-Morphe: 9.35.54  
-Reddit-Morphe: 2026.40.0  
-YouTube-Morphe: 21.35.448  
+Photos-Rushi: 7.98.0.1007591100  
+Telegram-Rushi: 12.10.1  
 
 Install [MicroG-RE](https://github.com/MorpheApp/MicroG-RE/releases) for non-root Google APKs  
 Use [zygisk-detach](https://github.com/j-hc/zygisk-detach) to detach patched apps from Play Store  
@@ -12,10 +10,7 @@ Every APK/module is published with [GitHub build provenance attestations](https:
 ```  
 gh attestation verify <file> --repo andrewliang25/patched-apps  
 ```  
-Patches: crimera/piko/patches-3.13.0.mpp  
-[Changelog](https://github.com/crimera/piko/releases/tag/v3.13.0)
+Patches: rushiranpise/morphe-patches/patches-1.25.0.mpp  
+[Changelog](https://github.com/rushiranpise/morphe-patches/releases/tag/v1.25.0)
 
-Patches: MorpheApp/morphe-patches/patches-2.8.0.mpp  
-[Changelog](https://github.com/MorpheApp/morphe-patches/releases/tag/v2.8.0)
-
-CLI: MorpheApp/morphe-cli/morphe-desktop-2.8.0-all.jar    
+CLI: MorpheApp/morphe-cli/morphe-desktop-2.9.0-all.jar    
