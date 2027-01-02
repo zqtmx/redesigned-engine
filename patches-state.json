@@ -6,16 +6,16 @@
     "crimera/piko": "patches-3.13.0.mpp"
   },
   "LINE-Andrew": {
-    "andrewliang25/morphe-patches": "patches-5.1.0.mpp"
+    "andrewliang25/morphe-patches": "patches-5.1.1.mpp"
   },
   "Music-Morphe": {
-    "MorpheApp/morphe-patches": "patches-2.8.0.mpp"
+    "MorpheApp/morphe-patches": "patches-2.9.0.mpp"
   },
   "Photos-Rushi": {
     "rushiranpise/morphe-patches": "patches-1.25.0.mpp"
   },
   "Reddit-Morphe": {
-    "MorpheApp/morphe-patches": "patches-2.8.0.mpp"
+    "MorpheApp/morphe-patches": "patches-2.9.0.mpp"
   },
   "Telegram-Rushi": {
     "rushiranpise/morphe-patches": "patches-1.25.0.mpp"
@@ -27,6 +27,6 @@
     "crimera/piko": "patches-3.13.0.mpp"
   },
   "YouTube-Morphe": {
-    "MorpheApp/morphe-patches": "patches-2.8.0.mpp"
+    "MorpheApp/morphe-patches": "patches-2.9.0.mpp"
   }
 }
